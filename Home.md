@@ -11,6 +11,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 ## [Features](#Features):
 * Handles optional image url by download.
 * Optional main (top) & sub (bottom) text labels.
+* Optional transparent background for image and text.
 * Optional window hide, activation, movable and onTop toggles.
 * Optional margins and borders
 * Optional text, its colour, and background colour.
