@@ -21,29 +21,31 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
 
-`SplashRef := SplashImg.SplashImag`
+**SplashRef** `:= SplashImg.SplashImag`
 
 And call it as follows:
 
-	SplashRef(imagePath: pathString, imageUrl: urlString
+**SplashRef**	`(imagePath: pathString, imageUrl: urlString`
 
-	, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue
+`, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
-	, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue
+`, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
 
-	, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value
+`, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
 
-	, mainText: string, mainBkgdColour: colourStringorVal
+`, mainText: string, mainBkgdColour: colourStringorVal`
 
-	, mainFontName: string, mainFontSize: value, mainFontWeight: value, mainFontColour: colourStringorVal
+`, mainFontName: string, mainFontSize: value, mainFontWeight: value, mainFontColour: colourStringorVal`
 
-	, mainFontQuality: value, mainFontItalic: boolValue, mainFontStrike: boolValue, mainFontUnderline: boolValue
+`, mainFontQuality: value, mainFontItalic: boolValue, mainFontStrike: boolValue, mainFontUnderline: boolValue`
 
-	, subText: string, subBkgdColour: colourStringorVal
+`, subText: string, subBkgdColour: colourStringorVal`
 
-	, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal
+`, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal`
 
-	, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)
+`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
+
+Defaults are used if `key: value` combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
 
 
 ## [WishList](#WishList):
