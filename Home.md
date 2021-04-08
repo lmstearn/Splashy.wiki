@@ -19,21 +19,31 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional standard font effects: quality, italic, strike, and Underline.
 
 ## [Usage](#Usage):
-Place the class in the script and make the function like:
+Place the class in the script and make the function reference like:
 
 `SplashRef := SplashImg.SplashImag`
 
+And call it as follows:
 
-`	SplashRef(imagePath: pathString, imageUrl: urlString`
-	`, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
-	`, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
-	`, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
-	`, mainText: string, mainBkgdColour: colourStringorVal`
-	`, mainFontName: string, mainFontSize: value, mainFontWeight: value, mainFontColour: colourStringorVal`
-	`, mainFontQuality: value, mainFontItalic: boolValue, mainFontStrike: boolValue, mainFontUnderline: boolValue`
-	`, subText: string, subBkgdColour: colourStringorVal`
-	`, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal`
-	`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
+	SplashRef(imagePath: pathString, imageUrl: urlString
+
+	, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue
+
+	, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue
+
+	, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value
+
+	, mainText: string, mainBkgdColour: colourStringorVal
+
+	, mainFontName: string, mainFontSize: value, mainFontWeight: value, mainFontColour: colourStringorVal
+
+	, mainFontQuality: value, mainFontItalic: boolValue, mainFontStrike: boolValue, mainFontUnderline: boolValue
+
+	, subText: string, subBkgdColour: colourStringorVal
+
+	, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal
+
+	, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)
 
 
 ## [WishList](#WishList):
