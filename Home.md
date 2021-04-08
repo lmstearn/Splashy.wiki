@@ -45,13 +45,14 @@ And call it as follows:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
 
-When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used whn _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
+When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used when _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
 
 
 ## [WishList](#WishList):
 
 * Non rectangular borders for text & image.
-* Marquee text scrolling, Can be done, but the entire text gui creation section has to be refactored.
+* Marquee text scrolling. Can be done, but the entire text gui creation section has to be refactored.
+* Provision for animated images.
 * Provision for more "non-standard" image types. would be nice, however there are heaps of graphic programs that can do this already.
 ## Version: 1.0
 
