@@ -5,7 +5,7 @@ A script that emulates the features of AutoHotkey's SplashImage command.
 ![](https://www.codeproject.com/KB/miscctrl/5292776/segfault.JPG)
 ## [Intro](#Intro):
 
-A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement](autohotkey.com/boards/viewtopic.php?t=45295). The script in Splashy has been extended to provide the basic SplashImage functionality, plus extras.
+A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement](autohotkey.com/boards/viewtopic.php?t=45295). The script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras.
 
 
 ## [Features](#Features):
@@ -25,7 +25,7 @@ Place the class in the script and make the function reference like:
 
 And call it as follows:
 
-**SplashRef**	`(imagePath: pathString, imageUrl: urlString`
+**SplashRef**	`(initSplash: value, imagePath: pathString, imageUrl: urlString`
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
@@ -45,7 +45,8 @@ And call it as follows:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
 
-When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used when _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
+`initSplash` is used to reset all unspecified values in the current `SplashRef` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
+When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
 
 
 ## [WishList](#WishList):
@@ -53,7 +54,7 @@ When `transCol` is used, margins are set to 0, and text background colours are s
 * Non rectangular borders for text & image.
 * Marquee text scrolling. Can be done, but the entire text gui creation section has to be refactored.
 * Provision for animated images.
-* Provision for more "non-standard" image types. would be nice, however there are heaps of graphic programs that can do this already.
+* Provision for more "non-standard" image types would be nice, however there are many graphic programs that can do this already.
 ## Version: 1.0
 
 ## Credits:
