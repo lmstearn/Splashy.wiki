@@ -18,6 +18,24 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
 
+## [Usage](#Usage):
+Place the class in the script and make the function like:
+
+`CallRef := SplashImg.SplashImag`
+
+
+`	SplashImagInit(imagePath: pathString, imageUrl: urlString`
+	`, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
+	`, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
+	`, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
+	`, mainText: string, mainBkgdColour: colourStringorVal`
+	`, mainFontName: string, mainFontSize: value, mainFontWeight: value, mainFontColour: colourStringorVal`
+	`, mainFontQuality: value, mainFontItalic: boolValue, mainFontStrike: boolValue, mainFontUnderline: boolValue`
+	`, subText: string, subBkgdColour: colourStringorVal`
+	`, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal`
+	`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
+
+
 ## [WishList](#WishList):
 
 * Non rectangular borders for text & image.
