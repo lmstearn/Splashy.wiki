@@ -45,7 +45,7 @@ And call it as follows:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
 
-Defaults are used if `key: value` combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
+When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used whn _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation.
 
 
 ## [WishList](#WishList):
