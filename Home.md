@@ -21,10 +21,10 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 ## [Usage](#Usage):
 Place the class in the script and make the function like:
 
-`CallRef := SplashImg.SplashImag`
+`SplashRef := SplashImg.SplashImag`
 
 
-`	SplashImagInit(imagePath: pathString, imageUrl: urlString`
+`	SplashRef(imagePath: pathString, imageUrl: urlString`
 	`, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 	`, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
 	`, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
