@@ -53,8 +53,11 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue})`
 
+
 If a parameter is not expressed in _key: value_ form, the script will terminate.
+
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
+
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
 
 
