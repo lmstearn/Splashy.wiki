@@ -62,12 +62,24 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 * imageUrl: Url path of image.
 * bkgdColour: Background colour.
 * vHide: Hides Splashy.
-noHWndActivate: Does not activate Splashy.
-vMovable: Splashy can be moved with mouse.
-vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
-vOnTop: Splashy always on top.
-vMgnX, vMgnY: Horizontal and vertical margins.
-value, vImgW: value, vImgH: value`
+* noHWndActivate: Does not activate Splashy.
+* vMovable: Splashy can be moved with mouse.
+* vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
+* vOnTop: Splashy always on top.
+* vMgnX, vMgnY: Horizontal and vertical margins.
+* vImgW, vImgH: Width and height for Splashy. If zero, image dimensions assumed.
+
+* mainText: Text to appear above the image.
+* mainBkgdColour: Background colour.
+* mainFontName: Name of an installed font.
+* mainFontSize: Font size: pos. integer usually under 50.
+* mainFontWeight: Font weight (docs: 1 => 1000 (400 is normal and 700 is bold))
+* mainFontColour: Font colour.
+* mainFontQuality: Either 0, 1, 2, 3, 4, 5. Refer docs for details
+* mainFontItalic:
+* mainFontStrike:
+* mainFontUnderline:
+
 
 
 
