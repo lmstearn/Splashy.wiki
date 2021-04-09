@@ -54,9 +54,11 @@ Or call with any number of the following parameters set, in no particular order:
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue})`
 
 
-If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are either a numerical quantity or a literal (quoted) string.
+If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
+
+The parameters are listed below with brief descriptions:
 
 * imagePath: Pathname of image.
 * imageUrl: Url path of image.
@@ -82,6 +84,7 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 A similar list of values exists for the (sub) text located below the image.
 
+…
 
 Colours can be either selected from the following list
 
