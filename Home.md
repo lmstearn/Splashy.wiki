@@ -58,10 +58,17 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
 
-* imagePath: pathname of image
-* imageUrl: url path of image
-* bkgdColour: Background colour
-* vHide: Hides the Splashy gui
+* imagePath: Pathname of image.
+* imageUrl: Url path of image.
+* bkgdColour: Background colour.
+* vHide: Hides Splashy.
+noHWndActivate: Does not activate Splashy.
+vMovable: Splashy can be moved with mouse.
+vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
+vOnTop: Splashy always on top.
+vMgnX, vMgnY: Horizontal and vertical margins.
+value, vImgW: value, vImgH: value`
+
 
 
 Colours can be any from this list
@@ -114,9 +121,11 @@ WHEAT
 WHITE
 YELLOW
 
-Or a quoted 6 digit RGB hex value. If the value is not quoted, it must be preceded by **0X**, else any colour values beginning with a letter will be treated as blank variables giving a black background.
+Or a quoted 6 digit RGB hex value. If the value is not quoted, it must be preceded by **0X**, else any colour values beginning with a letter will be treated as blank variables, producing a black background.
  
-When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
+When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour.
+
+If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK GUI command, other values undergo usual validation schema.
 
 
 ## [WishList](#WishList):
