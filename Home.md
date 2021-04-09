@@ -114,7 +114,8 @@ WHEAT
 WHITE
 YELLOW
 
-Or a quoted 
+Or a quoted 6 digit RGB hex value. If the value is not quoted, it must be preceded by **0X**, else any colour values beginning with a letter will be treated as blank variables giving a black background.
+ 
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
 
 
