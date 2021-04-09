@@ -25,7 +25,7 @@ Place the class in the script and make the function reference like:
 
 And call it as follows:
 
-**SplashRef**	`(initSplash: value, imagePath: pathString, imageUrl: urlString`
+**%SplashRef%**`(SplashImg, {initSplash: value, imagePath: pathString, imageUrl: urlString`
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
@@ -43,7 +43,7 @@ And call it as follows:
 
 `, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal`
 
-`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue)`
+`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue})`
 
 `initSplash` is used to reset all unspecified values in the current `SplashRef` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
 When `transCol` is used, margins are set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
