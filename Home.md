@@ -5,7 +5,7 @@ A script that emulates the features of AutoHotkey's SplashImage command.
 ![](https://www.codeproject.com/KB/miscctrl/5292776/segfault.JPG)
 ## [Intro](#Intro):
 
-A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement](autohotkey.com/boards/viewtopic.php?t=45295). The script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras.
+A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement](autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras.
 
 
 ## [Features](#Features):
