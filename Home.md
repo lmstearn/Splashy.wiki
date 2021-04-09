@@ -72,18 +72,18 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 * mainText: Text to appear above the image.
 * mainBkgdColour: Background colour.
 * mainFontName: Name of an installed font.
-* mainFontSize: Font size: pos. integer usually under 50.
+* mainFontSize: Font size: pos. integer usually under ~200.
 * mainFontWeight: Font weight (docs: 1 => 1000 (400 is normal and 700 is bold))
 * mainFontColour: Font colour.
 * mainFontQuality: Either 0, 1, 2, 3, 4, 5. Refer docs for details
-* mainFontItalic:
-* mainFontStrike:
-* mainFontUnderline:
+* mainFontItalic: _Text in italics_.
+* mainFontStrike: ~~Strike-through text~~.
+* mainFontUnderline: <ins>Underlined text</ins>.
+
+A similar list of values exists for the (sub) text located below the image.
 
 
-
-
-Colours can be any from this list
+Colours can be either selected from the following list
 
 > AQUAMARINE
 AUBURN
@@ -133,7 +133,8 @@ WHEAT
 WHITE
 YELLOW
 
-Or a quoted 6 digit RGB hex value. If the value is not quoted, it must be preceded by **0X**, else any colour values beginning with a letter will be treated as blank variables, producing a black background.
+
+… or a quoted 6 digit RGB hex value (**0X** prefix is optional). If the value is not quoted, it must then be preceded by **0X**, else any colour values beginning with a letter will be treated as blank variables, producing a black background.
  
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour.
 
