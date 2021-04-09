@@ -57,12 +57,64 @@ Or call with any number of the following parameters set, in no particular order:
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are either a numerical quantity or a literal (quoted) string.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
-imagePath: location of image in quotes
-imageUrl: urlString in quotes
-bkgdColour: Background colour
-vHide: Hides the Splashy gui
+
+* imagePath: pathname of image
+* imageUrl: url path of image
+* bkgdColour: Background colour
+* vHide: Hides the Splashy gui
 
 
+Colours can be any from this list
+
+> AQUAMARINE
+AUBURN
+BEIGE
+BLACK
+BLUE
+CELADON
+CERULEAN
+CHESTNUT
+CHOCOLATE
+CORAL
+CRIMSON
+CYAN
+DKSALMON
+FELDGRAU
+FUCHSIA
+GOLD
+GOLDENROD
+GRAPE
+GRAY
+GREEN
+INDIGO
+KHAKIGRAU
+LAVENDER
+LIME
+MAGENTA
+MAROON
+NAVY
+OLIVE
+ONYX
+ORANGE
+PEACH
+PLUM
+PURPLE
+RED
+SALMON
+SILVER
+STEINGRAU
+TAN
+TAUPE
+TEAL
+TURQUOISE
+VERMILION
+VIOLET
+VIRIDIAN
+WHEAT
+WHITE
+YELLOW
+
+Or a quoted 
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour. Defaults are used if _key: value_ combinations are omitted, font strings are treated as with the GUI command, other values undergo usual validation schema.
 
 
