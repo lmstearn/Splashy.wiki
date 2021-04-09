@@ -21,7 +21,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
 
-**SplashRef** `:= SplashImg.SplashImag`
+**SplashRef** `:= Splashy.SplashImg`
 
 And call it as follows:
 
@@ -33,7 +33,7 @@ To call with all default parameters set, just use
 
 Or call with any number of the following parameters set, in no particular order:
 
-**%SplashRef%**`(SplashImg, {initSplash: value, imagePath: pathString, imageUrl: urlString`
+**%SplashRef%**`(Splashy, {initSplash: value, imagePath: pathString, imageUrl: urlString`
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
