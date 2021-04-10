@@ -141,7 +141,9 @@ YELLOW
  
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour.
 
-If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK GUI command, other values undergo usual validation schema.
+Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
+
+If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 
 ## [WishList](#WishList):
