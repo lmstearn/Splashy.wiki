@@ -145,6 +145,8 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 
 If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
+## [Issues](#Issues):
+Because of "0" defaults in variadic functions, "0" equates to a null string, and so cannot be used as text.
 
 ## [WishList](#WishList):
 
