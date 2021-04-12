@@ -68,7 +68,7 @@ The parameters are listed below with brief descriptions:
 * vMovable: Splashy can be moved with mouse.
 * vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
 * vOnTop: Splashy always on top.
-* vMgnX, vMgnY: Horizontal and vertical margins.
+* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults.
 * vImgW, vImgH: Width and height for Splashy. If zero, image dimensions assumed.
 
 * mainText: Text to appear above the image.
@@ -146,7 +146,7 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 ## [Issues](#Issues):
-Because of "0" defaults in variadic functions, "0" equates to a null string, and so cannot be used as text.
+Because of "0" assigned to defaults in variadic functions, the character "0" equates to a null string, and so cannot be used by itself as text. "00" or any other combinations of other characters with "0" is fine.
 
 ## [WishList](#WishList):
 
