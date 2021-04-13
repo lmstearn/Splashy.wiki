@@ -51,8 +51,11 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, subFontName: string, subFontSize: value, subFontWeight: value, subFontColour: colourStringorVal`
 
-`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue})`
+`, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue}*)`
 
+Note the asterisk after the curly brackets. To quit Splashy, and reclaim some memory, 
+
+%SplashRef%(Splashy, {release: 1}*)
 
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
@@ -146,7 +149,7 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 ## [Issues](#Issues):
-Because of "0" assigned to defaults in variadic functions, the character "0" equates to a null string, and so cannot be used by itself as text. "00" or any other combinations of other characters with "0" is fine.
+Go here
 
 ## [WishList](#WishList):
 
