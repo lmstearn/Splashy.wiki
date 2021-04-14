@@ -85,7 +85,7 @@ The parameters are listed below with brief descriptions:
 * mainFontStrike: ~~Strike-through text~~.
 * mainFontUnderline: <ins>Underlined text</ins>.
 
-A similar list of values exists for the (sub) text located below the image.
+A similar list of values exists for the (sub) text located below the Splashy image.
 
 …
 
