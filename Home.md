@@ -53,7 +53,7 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue}*)`
 
-Note the asterisk after the curly brackets. To quit Splashy, and reclaim some memory, 
+Note the asterisk after the curly brackets. To reset and quit Splashy, reclaiming some memory, 
 
 %SplashRef%(Splashy, {release: 1}*)
 
@@ -146,7 +146,7 @@ When `transCol` is used, margins are automatically set to 0, and text background
 
 Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
 
-The handling of the image is performed in the script directory. If the imagePath is valid, the imageUrl is ignored. If the imagePath is invalid, the imageUrl is used, and the saved imageUrl file will assume the name constituent in imagePath. In this way, the imagePath field can be used by the caller to track multiple url downloads.
+The handling of the image is performed in the script directory. If the `imagePath` is valid, the `imageUrl` is ignored. If the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads.
 
 If a _key: value_ combinations is omitted, the previous non empty value for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
