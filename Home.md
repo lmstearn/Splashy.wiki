@@ -25,7 +25,7 @@ Place the class in the script and make the function reference like:
 
 And call it as follows:
 
-**%SplashRef%**`(Splashy, {comma separated Splashy parameter list})`
+**%SplashRef%**`(Splashy, {comma separated Splashy parameter list}*)`
 
 To call with all default parameters set, just use
 
