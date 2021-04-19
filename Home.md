@@ -151,7 +151,7 @@ The handling of the image is performed in the script directory. If the `imagePat
 If a _key: value_ pair combination is omitted, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 ## [Issues](#Issues):
-Go here
+If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 
 ## [WishList](#WishList):
 
