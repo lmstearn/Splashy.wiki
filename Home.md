@@ -39,7 +39,7 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
 
-`, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
+`, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
 
 `, mainText: string, mainBkgdColour: colourStringorVal`
 
@@ -71,6 +71,7 @@ The parameters are listed below with brief descriptions:
 * vMovable: Splashy can be moved with mouse.
 * vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
 * vOnTop: Splashy always on top.
+* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. "D" for default (centre).
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults.
 * vImgW, vImgH: Width and height for Splashy. If zero, image dimensions assumed, else if less than one, proportionate of screen width/height.
 
