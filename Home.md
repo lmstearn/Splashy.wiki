@@ -148,7 +148,12 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 
 If a _key: value_ pair combination is omitted, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
-The handling of the image is performed in the script directory. If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
+The handling of the image is performed in the script directory.
+### The short:
+`ImagePath` overrides the `imageUrl` field.
+### The long:
+If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
+
 
 ## [Issues](#Issues):
 If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
