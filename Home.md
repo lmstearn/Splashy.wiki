@@ -158,7 +158,6 @@ If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, speci
 
 ## [Issues](#Issues):
 If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
-As the defaults of the screen co-ordinates cannot be other than 0, the image cannot be set to (0,0) on `initSplash`.
 
 ## [WishList](#WishList):
 
