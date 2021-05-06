@@ -157,7 +157,8 @@ If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, speci
 
 
 ## [Issues](#Issues):
-If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
+* If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
+* If a portion of the form is moved off, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
 
 ## [WishList](#WishList):
 
