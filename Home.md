@@ -37,7 +37,7 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
-`, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
+`, vCentre: boolValue, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
 
 `, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
 
@@ -68,6 +68,7 @@ The parameters are listed below with brief descriptions:
 * bkgdColour: Background colour.
 * vHide: Hides Splashy.
 * noHWndActivate: Does not activate Splashy.
+* vCentre: Splashy displayed in centre of screen.
 * vMovable: Splashy can be moved with mouse.
 * vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
 * vOnTop: Splashy always on top.
