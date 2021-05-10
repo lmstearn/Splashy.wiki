@@ -159,7 +159,8 @@ If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, speci
 
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
-* If a portion of the form is moved off, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
+* If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
+* With the movable option on, moving the form under certain conditions can cause AHK to hang. Investigating: the chief suspects are the child controls.
 
 ## [WishList](#WishList):
 
