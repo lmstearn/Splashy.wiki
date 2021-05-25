@@ -70,7 +70,7 @@ The parameters are listed below with brief descriptions:
 * noHWndActivate: Does not activate Splashy.
 * vCentre: Splashy displayed in centre of screen.
 * vMovable: Splashy can be moved with mouse.
-* vBorder: As per GUI docs: if not zero/empty, "B" for thin border else WS_DLGFRAME.
+* vBorder: As per GUI docs: No border if zero/empty, else "B" for thin border, any other value WS_DLGFRAME.
 * vOnTop: Splashy always on top.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. "D" for default (centre).
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults.
