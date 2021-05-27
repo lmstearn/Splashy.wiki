@@ -33,7 +33,7 @@ To call with all default parameters set, just use
 
 Or call with any number of the following parameters set, in no particular order:
 
-**%SplashRef%**`(Splashy, {initSplash: value, imagePath: pathString, imageUrl: urlString`
+**%SplashRef%**`(Splashy, {initSplash: boolValue, imagePath: pathString, imageUrl: urlString`
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
