@@ -53,13 +53,16 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue}*)`
 
-Note the asterisk after the curly brackets. To reset and quit Splashy, reclaiming some memory, 
+Note the asterisk after the closed curly brackets. To reset and quit Splashy, reclaiming some memory, 
 
-%SplashRef%(Splashy, {release: 1}*)
+**%SplashRef%**`(Splashy, {release: 1}*)`
 
-### **Note**: 
+
+***
+
+
+## [Notes](#Notes):
 When `release` is set in the call, all other parameters in the list are ignored.
-
 
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
