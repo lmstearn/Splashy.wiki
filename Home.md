@@ -57,6 +57,10 @@ Note the asterisk after the curly brackets. To reset and quit Splashy, reclaimin
 
 %SplashRef%(Splashy, {release: 1}*)
 
+### **Note**: 
+When `release` is set in the call, all other parameters in the list are ignored.
+
+
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
