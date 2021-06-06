@@ -2,7 +2,7 @@ Welcome to the Splashy wiki!
 
 A script that emulates the features of AutoHotkey's SplashImage command.
 
-![](https://www.codeproject.com/KB/miscctrl/5292776/segfault.JPG)
+![](http://www.ozemail.com.au/~lmstearn/files/splashy.png)
 ## [Intro](#Intro):
 
 A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement]( https://autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras.
