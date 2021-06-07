@@ -17,6 +17,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional text, its colour, and background colour.
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
+* An additional interface for testing/sandboxing based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441).
 
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
