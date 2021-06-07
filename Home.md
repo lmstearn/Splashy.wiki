@@ -69,6 +69,8 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
 
+`Release` and `initSplash` are the only parameters which are not saved between calls of Splashy, so they operate at default values unless set to  a nonzero value.
+
 The parameters are listed below with brief descriptions:
 
 * imagePath: Pathname of image.
