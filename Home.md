@@ -17,6 +17,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional text, its colour, and background colour.
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
+* Optional embedded png type images.
 * An additional interface for testing/sandboxing based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441).
 
 ## [Usage](#Usage):
@@ -54,7 +55,7 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, subFontQuality: value, subFontItalic: boolValue, subFontStrike: boolValue, subFontUnderline: boolValue}*)`
 
-Note the asterisk after the closed curly brackets. To reset and quit Splashy, reclaiming some memory, 
+Note the asterisk **"*"** after the closed curly brackets. To reset and quit Splashy, reclaiming some memory, 
 
 **%SplashRef%**`(Splashy, {release: 1}*)`
 
@@ -73,7 +74,7 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 The parameters are listed below with brief descriptions:
 
-* imagePath: Pathname of image.
+* imagePath: Pathname of image. If it contains an asterisk **"*"**, the embedded image is used
 * imageUrl: Url path of image.
 * bkgdColour: Background colour.
 * vHide: Hides Splashy.
@@ -160,6 +161,8 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 
 If a _key: value_ pair combination is omitted, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
+To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. If the `ImagePath` string contains an asterisk **"*"** the png is displayed.
+
 The handling of the image is performed in the script directory.
 ### The short:
 `ImagePath` overrides the `imageUrl` field.
@@ -170,7 +173,7 @@ If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, speci
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
-* With the movable option on, moving the form under certain conditions can cause AHK to hang. Investigating: the chief suspects are the child controls.
+* With the movable option on, moving the form under certain conditions can cause AHK to hang. Investigating: the chief suspect is the handling of the child controls.
 
 ## [WishList](#WishList):
 
