@@ -74,7 +74,7 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 The parameters are listed below with brief descriptions:
 
-* imagePath: Pathname of image. If it contains an asterisk **"*"**, the embedded image is used
+* imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
 * imageUrl: Url path of image.
 * bkgdColour: Background colour.
 * vHide: Hides Splashy.
@@ -161,7 +161,7 @@ Splashy sets margins by positioning the controls rather than call [Gui, Margin](
 
 If a _key: value_ pair combination is omitted, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
-To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. If the `ImagePath` string contains an asterisk **"*"** the png is displayed.
+To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
 
 The handling of the image is performed in the script directory.
 ### The short:
