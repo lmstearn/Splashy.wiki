@@ -84,7 +84,7 @@ The parameters are listed below with brief descriptions:
 * vBorder: As per GUI docs: No border if zero/empty, else "B" for thin border, any other value WS_DLGFRAME.
 * vOnTop: Splashy always on top.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. "D" for default (centre).
-* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults.
+* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (SM_CXEDGE, SM_CYEDGE).
 * vImgW, vImgH: Width and height for Splashy. If zero or negative, image dimensions assumed, else, if less than one, proportionate of screen width/height.
 
 * mainText: Text to appear above the image.
