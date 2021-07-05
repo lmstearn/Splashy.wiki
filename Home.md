@@ -83,7 +83,7 @@ The parameters are listed below with brief descriptions:
 * vMovable: Splashy can be moved with mouse.
 * vBorder: As per GUI docs: No border if zero, else "B" for thin border, any other value WS_DLGFRAME.
 * vOnTop: Splashy always on top.
-* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. "D" for default (centre).
+* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a **null** value applied to either value will centre Splashy on the appropriate axis.
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (SM_CXEDGE, SM_CYEDGE).
 * vImgW, vImgH: Width and height for Splashy. If zero or negative, image dimensions assumed, else, if less than one, proportionate of screen width/height.
 
