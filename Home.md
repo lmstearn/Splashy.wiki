@@ -175,7 +175,7 @@ The items in the GUI of SplashyTest are arranged as per the Splashy function as 
 It features
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
 * A standard colour selection dialog for the colours in Splashy.
-* A FileSelect dialog for the `ImagePath`. The only complication is that it will not accept the asterisk **"*"** for the embedded image for obvious reasons. Instead, the option for the embedded image is set when the dialog is cancelled, and remains the default until another `ImagePath` is selected to replace it.
+* A dialog for input of either a `FileSelect` for the `ImagePath` or an asterisk **"*"** for the embedded image.
 
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
