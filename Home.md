@@ -72,6 +72,8 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 `Release` and `initSplash` are the only parameters which are not saved between calls of Splashy, so they operate at default values unless set to  a nonzero value.
 
+_All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
+
 The parameters are listed below with brief descriptions:
 
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
@@ -81,10 +83,10 @@ The parameters are listed below with brief descriptions:
 * noHWndActivate: Does not activate Splashy.
 * vCentre: Splashy displayed in centre of screen.
 * vMovable: Splashy can be moved with mouse.
-* vBorder: No border if zero, else use either [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (WS_EX_WINDOWEDGE), **S** (WS_EX_STATICEDGE), **C**, (WS_EX_CLIENTEDGE), and **D** (WS_EX_DLGMODALFRAME). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is WS_DLGFRAME.
+* vBorder: No border if zero, else use either [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C**, (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`.
 * vOnTop: Splashy always on top.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a null value **("")** applied to either value will centre Splashy on the appropriate axis.
-* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (SM_CXEDGE, SM_CYEDGE).
+* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
 * vImgW, vImgH: Width and height for Splashy. If zero or negative, image dimensions assumed, else, if less than one, proportionate of screen width/height.
 
 * mainText: Text to appear above the image.
