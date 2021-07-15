@@ -13,7 +13,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional main (top) & sub (bottom) text labels.
 * Optional transparent background for image and text.
 * Optional window hide, activation, movable and onTop toggles.
-* Optional margins and borders
+* Optional margins and extra border styles.
 * Optional text, its colour, and background colour.
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
