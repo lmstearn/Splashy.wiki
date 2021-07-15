@@ -178,7 +178,7 @@ It features
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
 * A standard colour selection dialog for the colours in Splashy.
 * A dialog for input of either a `FileSelect` for the `ImagePath` or an asterisk **"*"** for the embedded image.
-* Parameters like `vBorder` which can accept an empty value in the class, will (instead of the null value), if intended for removal, either accept 0 in the dialog or be switched off for the same effect.
+* Parameters like `vBorder` which can accept an empty value in the class when intended for removal, will (instead of the null value), either accept 0 in the SplashyTest dialog or be switched off there for the same effect.
 
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
