@@ -207,7 +207,8 @@ List:
 
 # Version: 1.0 Beta.
 AHK v1: [Download](https://github.com/lmstearn/Splashy/archive/refs/heads/main.zip). (The class is already in SplashyTest)
+
 AHK v2: In the pipeline.
 
 ## Credits:
-* Many thanks to the AutoHotkey community! :thumbup:
+* Many thanks to the AutoHotkey community! 👍
