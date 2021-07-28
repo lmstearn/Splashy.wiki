@@ -5,8 +5,12 @@ A script that emulates the features of AutoHotkey's SplashImage command.
 ![](http://www.ozemail.com.au/~lmstearn/files/splashy.png)
 ## [Intro](#Intro):
 
-A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement]( https://autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras.
+A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement]( https://autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras. Essentially, Splashy displays an image that can be referred to in conjunction with a running script.
 
+## Why?
+Recommended for use in a script by greeting, transition, or any other purpose to illustrate or highlight some feature or subject of topical interest.
+
+_**The best way to see how Splashy works is to run the SplashyTest script below.**_
 
 ## [Features](#Features):
 * Handles optional image url by download.
@@ -18,7 +22,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
 * Optional embedded png type images.
-* An additional interface for testing/sandboxing based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441).
+* An additional interface for testing and sandboxing.
 
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
@@ -70,7 +74,7 @@ If a parameter is not expressed in _key: value_ form, the script will terminate.
 
 `initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
 
-`Release` and `initSplash` are the only parameters which are not saved between calls of Splashy, so they operate at default values unless set to  a nonzero value.
+`Release` and `initSplash` are the only parameters which are not saved between calls of Splashy, thus automatically revert to default values if not set again in a following call.
 
 _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
@@ -165,34 +169,45 @@ If a _key: value_ pair combination is omitted, or a value is invalid for the key
 
 To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
 
-The handling of the image is performed in the script directory.
-### The short:
+The file handling of the image is always performed in the directory where the Splashy script is called.
+### Image type precedence:
+The short:
 `ImagePath` overrides the `imageUrl` field.
 ### The long:
 If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
 
 ## [SplashyTest](#SplashyTest):
-This utility is another AHK script that demonstrates the capabilities of Splashy.
-The items in the GUI of SplashyTest are arranged as per the Splashy function as described above.
-It features
+This utility demonstrates the capabilities of Splashy. The items in the GUI of SplashyTest (based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441)playlist) are arranged as per the Splashy function as described above. It features:
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
 * A standard colour selection dialog for the colours in Splashy.
 * A dialog for input of either a `FileSelect` for the `ImagePath` or an asterisk **"*"** for the embedded image.
 * Parameters like `vBorder` which can accept an empty value in the class when intended for removal, will (instead of the null value), either accept 0 in the SplashyTest dialog or be switched off there for the same effect.
+
+The way the gui works is:
+1. Button which is `Off`: Toggle on (in some cases prompt to insert value). Value, text, font, or colour dialogs can be cancelled with no change.
+2. Button which is `On`: Click will not de-activate the item in the gui- it simply `Remove`s it from the function call, where the value just set remains stored in the class (lime-green).
+3. Button with `Removed` value: Click will either toggle off the item, removing it from the class, or prompt for another value. If it is a value, text, font, or colour, the usual prompts appear again, along with the option of cancelling out with no change.
 
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
 * With the movable option on, moving the form under certain conditions can cause AHK to hang. Investigating: the chief suspect is the handling of the child controls.
 * No sizing borders intended for implementation in Splashy.
+* Certain commented sections of code are retained for the possible implementation of Marquee. They can be removed as per feedback.
 
 ## [WishList](#WishList):
-
+List:
+* Provision for more than one embedded image, possibly referenced by something like (**, ***, ****, ...).
+* Provision for image fade/materialize.
+* Provision for image to (auto) scroll in the viewport.
 * Non rectangular borders for text & image.
 * Marquee text scrolling. Can be done, but the entire text gui creation section has to be refactored.
 * Provision for animated images.
-* Provision for more "non-standard" image types would be nice, however there are many graphic programs that can do this already.
-## Version: 1.0
+* Provision for more "non-standard" image types. Nice, albeit more of a convenience, as there are many graphic programs that can do this already.
+
+# Version: 1.0 Beta.
+AHK v1: [Download](https://github.com/lmstearn/Splashy/archive/refs/heads/main.zip). (The class is already in SplashyTest)
+AHK v2: In the pipeline.
 
 ## Credits:
-* AutoHotkey
+* Many thanks to the AutoHotkey community! :thumbup:
