@@ -202,6 +202,7 @@ List:
 * Provision for image to (auto) scroll in the viewport.
 * Non rectangular borders for text & image.
 * Marquee text scrolling. Can be done, but the entire text gui creation section has to be refactored.
+* Provision for text following a specified curve.
 * Provision for animated images.
 * Provision for more "non-standard" image types. Nice, albeit more of a convenience, as there are many graphic programs that can do this already.
 
