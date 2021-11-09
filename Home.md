@@ -206,10 +206,17 @@ List:
 * Provision for animated images.
 * Provision for more "non-standard" image types. Nice, albeit more of a convenience, as there are many graphic programs that can do this already.
 
-# Version: 1.0 Beta.
-AHK v1: [Download](https://github.com/lmstearn/Splashy/archive/refs/heads/main.zip). (The class is already in SplashyTest)
+## Versions
 
-AHK v2: In the pipeline.
+### AHK v1: 
+[Download](https://github.com/lmstearn/Splashy/archive/refs/heads/main.zip). (The class is already in SplashyTest)
+### 1.0 Beta
+* Initial release
+### 1.1 Beta Update.
+* Minor code twiddles
+* Fixed test gui buttons after `Release`
+
+### AHK v2: In the pipeline.
 
 ## Credits:
 * Many thanks to the AutoHotkey community! 👍
