@@ -71,7 +71,7 @@ Note the asterisk **"*"** after the closed curly brackets. To reset and quit Spl
 ## [Notes](#Notes):
 When `release` is set in the call, all other parameters in the list are ignored.
 
-If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
+If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
 `initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
 
@@ -168,7 +168,7 @@ When `transCol` is used, margins are automatically set to 0, and text background
 
 Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
 
-If a _key: value_ pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
+If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
 
