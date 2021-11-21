@@ -34,7 +34,7 @@ And call it as follows:
 
 **%SplashRef%**`(Splashy, {comma separated Splashy parameter list}*)`
 
-To call with all default parameters set, just use
+To call with all (base) default parameters set, just use
 
 **%SplashRef%**`(Splashy, {})`
 
@@ -168,7 +168,7 @@ When `transCol` is used, margins are automatically set to 0, and text background
 
 Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
 
-If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
+If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes (base) default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
 To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
 
