@@ -13,6 +13,7 @@ Recommended for use in a script by greeting, transition, or any other purpose to
 _**The best way to see how Splashy works is to run the SplashyTest script below.**_
 
 ## [Features](#Features):
+* Handles multiple images.
 * Handles optional image url by download.
 * Optional main (top) & sub (bottom) text labels.
 * Optional transparent background for image and text.
@@ -39,7 +40,7 @@ To call with all default parameters set, just use
 
 Or call with any number of the following parameters set, in no particular order:
 
-**%SplashRef%**`(Splashy, {initSplash: boolValue, imagePath: pathString, imageUrl: urlString`
+**%SplashRef%**`(Splashy, {initSplash: boolValue, instance: value, imagePath: pathString, imageUrl: urlString`
 
 `, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
 
@@ -72,9 +73,11 @@ When `release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
-`initSplash` is used to reset all unspecified values in the current `Splashy` parameter list to defaults, it is not mandatory in the _first_ call from the current thread, however.
+`initSplash` is used to reset all key: value combinations _not_ included in the current `Splashy` parameter list to defaults, thus it has no ewffect in the _first_ call from the current thread, however.
 
-`Release` and `initSplash` are the only parameters which are not saved between calls of Splashy, thus automatically revert to default values if not set again in a following call.
+`InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
+
+A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy. If a number in the preceding set is entered instead, updates will be made to that numbered instance of Splashy image, instead to the last instance created. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed.
 
 _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
@@ -210,11 +213,15 @@ List:
 
 ### AHK v1: 
 [Download](https://github.com/lmstearn/Splashy/archive/refs/heads/main.zip). (The class is already in SplashyTest)
-### 1.0 Beta
+### 1.0 Beta:
 * Initial release
-### 1.1 Beta Update.
+### 1.1 Beta Update:
 * Minor code twiddles
 * Fixed test gui buttons after `Release`
+### 1.2 Beta Update:
+* Multiple Splashy instances
+* Better class management
+* More clarifications in the docs
 
 ### AHK v2: In the pipeline.
 
