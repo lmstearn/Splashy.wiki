@@ -73,7 +73,7 @@ When `release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in _key: value_ form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
-`initSplash` is used to reset all key: value combinations _not_ included in the current `Splashy` parameter list to defaults, thus it has no ewffect in the _first_ call from the current thread, however.
+`initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
 
 `InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
