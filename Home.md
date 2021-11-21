@@ -77,7 +77,7 @@ If a parameter is not expressed in **key**: **value** form, the script will term
 
 `InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
-A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy. If a number in the preceding set is entered instead, updates will be made to that numbered instance of Splashy image, instead to the last instance created. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed.
+A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it possessing the attributes of the last instance, along with any updated attributes in the current Splashy parameter list. If a number in the preceding set is entered instead, updates will be made to that numbered instance of Splashy image, instead to the last instance created. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed.
 
 _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
