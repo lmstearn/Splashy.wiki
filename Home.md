@@ -77,12 +77,17 @@ If a parameter is not expressed in **key**: **value** form, the script will term
 
 `InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
-A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it inheriting the attributes of the last instance, along with other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image, instead of to the last instance created. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed.
+A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A value of zero and larger negative values are ignored.
 
 _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
 The parameters are listed below with brief descriptions:
 
+
+* InitSplash: Resets all parameters stored in Splashy class to base (see [Notes](#Notes)).
+* Instance: Parameter directs changes to an existing instance of the image, or creates new instances (see [Notes](#Notes)).
+* Release: Resets and clears Splashy, destroying all images (see [Notes](#Notes)).
+* imageUrl: Url path of image.
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
 * imageUrl: Url path of image.
 * bkgdColour: Background colour.
