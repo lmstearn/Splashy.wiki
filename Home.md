@@ -226,7 +226,7 @@ List:
 ### 1.2 Beta Update:
 * Multiple Splashy instances
 * Better class management
-* More clarifications in the docs
+* Further clarifications in the docs
 
 ### AHK v2: In the pipeline.
 
