@@ -184,6 +184,7 @@ The short:
 If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
 
 ## [SplashyTest](#SplashyTest):
+![SplashyTest.jpg](wiki/Images/SplashyTest.jpg)
 This utility demonstrates the capabilities of Splashy. The items in the GUI of SplashyTest (based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441) are arranged as per the Splashy function as described above. It features:
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
 * A standard colour selection dialog for the colours in Splashy.
