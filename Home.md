@@ -185,6 +185,7 @@ If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, speci
 
 ## [SplashyTest](#SplashyTest):
 ![SplashyTest.jpg](wiki/Images/SplashyTest.jpg)
+
 This utility demonstrates the capabilities of Splashy. The items in the GUI of SplashyTest (based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441) are arranged as per the Splashy function as described above. It features:
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
 * A standard colour selection dialog for the colours in Splashy.
