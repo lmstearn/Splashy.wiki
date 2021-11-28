@@ -66,20 +66,7 @@ Note the asterisk **"*"** after the closed curly brackets. To reset and quit Spl
 
 ***
 
-
-## [Notes](#Notes):
-When `release` is set in the call, all other parameters in the list are ignored.
-
-If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
-
-`initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
-
-`InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
-
-A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A value of zero and larger negative values are ignored.
-
-_All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
-
+## [Parameters](#Parameters):
 The parameters are listed below with brief descriptions:
 
 
@@ -94,7 +81,7 @@ The parameters are listed below with brief descriptions:
 * noHWndActivate: Does not activate Splashy.
 * vCentre: Splashy displayed in centre of screen.
 * vMovable: Splashy can be moved with mouse.
-* vBorder: No border if empty or zero, else use either [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
+* vBorder: No border if empty or zero, else use either a **string ""** containing [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
 * vOnTop: Splashy always on top.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a null value **("")** applied to either value will centre Splashy on the appropriate axis.
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
@@ -113,8 +100,36 @@ The parameters are listed below with brief descriptions:
 
 A similar list of values exists for the (sub) text located below the Splashy image.
 
+
+## [Notes](#Notes):
+When `release` is set in the call, all other parameters in the list are ignored.
+
+If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
+
+`initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
+
+`InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
+
+A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A value of zero and larger negative values are ignored.
+
+A limitation of Splashy is borders cannot be used for sizing images. _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
+
+Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
+
+If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes (base) default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
+
+To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
+
+The file handling of the image is always performed in the directory where the Splashy script is called.
+### Image type precedence:
+The short:
+`ImagePath` overrides the `imageUrl` field.
+### The long:
+If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
+
 …
 
+## [Colours](#Colours):
 Colours can be either selected from the following list
 
 > AQUAMARINE
@@ -170,18 +185,6 @@ YELLOW
  
 When `transCol` is used, margins are automatically set to 0, and text background colours are set to the image background colour.
 
-Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
-
-If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes (base) default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
-
-To generate an embedded png image, run [ImageToInclude](https://github.com/mmikeww/image2include) and copy the generated string into the `PicInScript` variable found in `GetPicWH()` function. From the generated **Create_Your_png.ahk** script, copy the value for the image size into the preceding `VarSetCapacity` statement. Finally, to launch the image, insert an asterisk **"*"** in the `ImagePath` string variable.
-
-The file handling of the image is always performed in the directory where the Splashy script is called.
-### Image type precedence:
-The short:
-`ImagePath` overrides the `imageUrl` field.
-### The long:
-If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
 
 ## [SplashyTest](#SplashyTest):
 ![SplashyTest.jpg](wiki/Images/SplashyTest.jpg)
