@@ -13,6 +13,7 @@ _**The best way to see how Splashy works is to run the SplashyTest script below.
 
 ## [Features](#Features):
 * Handles multiple images.
+* Enables parent window control.
 * Handles optional image url by download.
 * Optional main (top) & sub (bottom) text labels.
 * Optional transparent background for image and text.
@@ -39,13 +40,13 @@ To call with all (base) default parameters set, just use
 
 Or call with any number of the following parameters set, in no particular order:
 
-**%SplashRef%**`(Splashy, {initSplash: boolValue, instance: value, imagePath: pathString, imageUrl: urlString`
+**%SplashRef%**`(Splashy, {initSplash: boolValue, instance: value, parent: boolValue, imagePath: pathString`
 
-`, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue, noHWndActivate: boolValue`
+`, imageUrl: urlString, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue`
 
-`, vCentre: boolValue, vMovable: boolValue, vBorder: borderString, vOnTop: boolValue`
+`, noHWndActivate: boolValue, vCentre: boolValue, vMovable: boolValue, vBorder: borderString`
 
-`, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
+`, vOnTop: boolValue, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
 
 `, mainText: string, mainBkgdColour: colourStringorVal`
 
@@ -72,6 +73,7 @@ The parameters are listed below with brief descriptions:
 
 * InitSplash: Resets all parameters stored in Splashy class to base (see [Notes](#Notes)).
 * Instance: Parameter directs changes to an existing instance of the image, or creates new instances (see [Notes](#Notes)).
+* Parent: Splashy becomes the child window of the calling AHK gui thread.
 * Release: Resets and clears Splashy, destroying all images (see [Notes](#Notes)).
 * imageUrl: Url path of image.
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
@@ -203,7 +205,7 @@ The way the gui works is:
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
-* With the movable option on, moving the form under certain conditions can cause AHK to hang. Investigating: the chief suspect is the handling of the child controls.
+* With the movable option on, moving the form either across the edge of the parent form or screen can cause Splashy/AHK to hang. Investigating: a chief suspect is the handling of the child controls.
 * No sizing borders intended for implementation in Splashy.
 * Certain commented sections of code are retained for the possible implementation of Marquee. They can be removed as per feedback.
 
@@ -217,6 +219,8 @@ List:
 * Provision for text following a specified curve.
 * Provision for animated images.
 * Provision for more "non-standard" image types. Nice, albeit more of a convenience, as there are many graphic programs that can do this already.
+* As with parent windows, owner windows with Splashy are certainly possible, and warrant inclusion in a later release.
+
 
 ## Versions
 
@@ -231,6 +235,7 @@ List:
 * Multiple Splashy instances
 * Better class management
 * Further clarifications in the docs
+* Parent window option
 
 ### AHK v2: In the pipeline.
 
