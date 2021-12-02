@@ -110,7 +110,7 @@ If a parameter is not expressed in **key**: **value** form, the script will term
 
 `initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
 
-`InitSplash`, `instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
+`InitSplash`, `instance`, and `release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
 A new "`instance`" of the Splashy image is created when specifying some quantity other than what is contained in the set of existing instances {1, 2, ...}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A value of zero and larger negative values are ignored.
 
@@ -230,7 +230,7 @@ List:
 * Initial release
 ### 1.1 Beta Update:
 * Minor code twiddles
-* Fixed test gui buttons after `Release`
+* Fixed test gui buttons after `release`
 ### 1.2 Beta Update:
 * Multiple Splashy instances
 * Better class management
