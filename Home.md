@@ -9,7 +9,7 @@ A while back, one of our erstwhile AHK frequent posters had the idea of providin
 ## Why?
 Recommended for use in a script by greeting, transition, or any other purpose to illustrate or highlight some feature or subject of topical interest.
 
-_**The best way to see how Splashy works is to run the [SplashyTest](https://github.com/lmstearn/Splashy/wiki#SplashyTest) script.**_
+_**The best way to see how Splashy works is to run the [SplashyTest](Splashy/wiki#SplashyTest) script.**_
 
 ## [Features](#Features):
 * Handles multiple images.
@@ -23,7 +23,7 @@ _**The best way to see how Splashy works is to run the [SplashyTest](https://git
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
 * Optional embedded png type images.
-* An additional interface for testing and sandboxing.
+* An additional interface, [SplashyTest](Splashy/wiki#SplashyTest) for testing and sandboxing.
 
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
