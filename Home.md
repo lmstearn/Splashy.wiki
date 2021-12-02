@@ -9,7 +9,7 @@ A while back, one of our frequent posters had the idea of providing a [no-frills
 ## Why?
 Recommended for use in a script by greeting, transition, or any other purpose to illustrate or highlight some feature or subject of topical interest.
 
-_**The best way to see how Splashy works is to run the SplashyTest script below.**_
+_**The best way to see how Splashy works is to run the [SplashyTest](https://github.com/lmstearn/Splashy/wiki#SplashyTest) script.**_
 
 ## [Features](#Features):
 * Handles multiple images.
