@@ -4,7 +4,7 @@ A script that emulates the features of AutoHotkey's SplashImage command.
 ![splashy.jpg](wiki/Images/Splashy.jpg)
 ## [Intro](#Intro):
 
-A while back, one of our frequent posters had the idea of providing a [no-frills SplashImage replacement]( https://autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras. Essentially, Splashy displays an image that can be referred to in conjunction with a running script.
+A while back, one of our erstwhile AHK frequent posters had the idea of providing a [no-frills SplashImage replacement]( https://autohotkey.com/boards/viewtopic.php?t=45295). In response, the script in Splashy has been extended to provide the basic SplashImage functionality, plus one or two (no thrills) extras. Essentially, Splashy displays an image that can be referred to in conjunction with a running script.
 
 ## Why?
 Recommended for use in a script by greeting, transition, or any other purpose to illustrate or highlight some feature or subject of topical interest.
