@@ -85,7 +85,7 @@ The parameters are listed below with brief descriptions:
 * vMovable: Splashy can be moved with mouse.
 * vBorder: No border if empty or zero, else use either a **string ""** containing [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
 * vOnTop: Splashy always on top.
-* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a null value **("")** applied to either value will centre Splashy on the appropriate axis.
+* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a **(c)** applied to either value will centre Splashy on the appropriate axis.
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
 * vImgW, vImgH: Width and height for Splashy. If zero or negative, image dimensions assumed, else, if less than one, proportionate of screen width/height.
 
