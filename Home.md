@@ -87,7 +87,7 @@ The parameters are listed below with brief descriptions:
 * vOnTop: Splashy always on top.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a **(c)** applied to either value will centre Splashy on the appropriate axis.
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
-* vImgW, vImgH: Width and height for Splashy. If zero or negative, image dimensions assumed, else, if less than one, proportionate of screen width/height.
+* vImgW, vImgH: Width and height for Splashy for any value 10 or greater. If greater than zero, proportionate of image dimensions. If a negative value ranging from -10 to 0, proportionate of screen width/height. Otherwise, for zero or other negative values, image dimensions assumed.
 
 * mainText: Text to appear above the image.
 * mainBkgdColour: Background colour.
