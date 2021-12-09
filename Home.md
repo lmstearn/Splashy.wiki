@@ -75,10 +75,10 @@ The parameters are listed below with brief descriptions:
 * Instance: Parameter directs changes to an existing instance of the image, or creates new instances (see [Notes](#Notes)).
 * Parent: Splashy becomes the child window of the calling AHK gui thread.
 * Release: Resets and clears Splashy, destroying all images (see [Notes](#Notes)).
-* imageUrl: Url path of image.
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
 * imageUrl: Url path of image.
 * bkgdColour: Background colour.
+* transcol: A toggle. Uses [Winset](https://www.autohotkey.com/docs/commands/WinSet.htm#TransColor) to make all background colours set in Splashy to transparent.
 * vHide: Hides Splashy.
 * noHWndActivate: Does not activate Splashy.
 * vCentre: Splashy displayed in centre of screen.
