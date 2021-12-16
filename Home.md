@@ -44,9 +44,9 @@ Or call with any number of the following parameters set, in no particular order:
 
 `, imageUrl: urlString, bkgdColour: colourStringorVal, transCol: boolValue, vHide: boolValue`
 
-`, noHWndActivate: boolValue, vCentre: boolValue, vMovable: boolValue, vBorder: borderString`
+`, noHWndActivate: boolValue, vOnTop: boolValue, vMovable: boolValue, vBorder: borderString`
 
-`, vOnTop: boolValue, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
+`, vImgTxtSize: boolValue, vPosX: value, vPosY: value, vMgnX: value, vMgnY: value, vImgW: value, vImgH: value`
 
 `, mainText: string, mainBkgdColour: colourStringorVal`
 
@@ -81,11 +81,11 @@ The parameters are listed below with brief descriptions:
 * transcol: A toggle. Uses [Winset](https://www.autohotkey.com/docs/commands/WinSet.htm#TransColor) to make all background colours set in Splashy to transparent.
 * vHide: Hides Splashy.
 * noHWndActivate: Does not activate Splashy.
-* vCentre: Splashy displayed in centre of screen.
+* vOnTop: Splashy always on top.
 * vMovable: Splashy can be moved with mouse.
 * vBorder: No border if empty or zero, else use either a **string ""** containing [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
-* vOnTop: Splashy always on top.
-* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. Ignored if `vCentre` is set, if `vCentre` is not set, a **(c)** applied to either value will centre Splashy on the appropriate axis.
+* vImgTxtSize: Size Splashy image width to match the width of longest text in controls, and of multiline portions.
+* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. A (quoted) **(c)** applied to any of `vPosX` or `vPosY` will centre Splashy on the appropriate axes.
 * vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
 * vImgW, vImgH: Width and height for Splashy for any value 10 or greater. If greater than zero, proportionate of image dimensions. If a negative value ranging from -10 to 0, proportionate of screen width/height. Otherwise, for zero or other negative values, image dimensions assumed.
 
@@ -236,6 +236,12 @@ List:
 * Better class management
 * Further clarifications in the docs
 * Parent window option
+
+### 1.3 Beta Update:
+* Introduce vImgTxtSize: size image to text
+* Removed vCentre as redundant
+* Refactor code for text controls
+
 
 ### AHK v2: In the pipeline.
 
