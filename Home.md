@@ -86,7 +86,7 @@ The parameters are listed below with brief descriptions:
 * vBorder: No border if empty or zero, else use either a **string ""** containing [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
 * vImgTxtSize: Size Splashy image width to match the width of longest text in controls, and of multiline portions.
 * vPosX, vPosY: Left, top, screen co-ordinates for Splashy. A (quoted) **c** (or **C**) applied to any of `vPosX` or `vPosY` will centre Splashy on the appropriate axes.
-* vMgnX, vMgnY: Horizontal and vertical margins. "D" for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
+* vMgnX, vMgnY: Horizontal and vertical margins. "d" (or "D") for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
 * vImgW, vImgH: Width and height for Splashy for any value 10 or greater. If greater than zero, proportionate of image dimensions. If a negative value ranging from -10 to 0, proportionate of screen width/height. Otherwise, for zero or other negative values, image dimensions assumed.
 
 * mainText: Text to appear above the image.
