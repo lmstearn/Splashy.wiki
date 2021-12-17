@@ -104,6 +104,9 @@ A similar list of values exists for the (sub) text located below the Splashy ima
 
 
 ## [Notes](#Notes):
+
+Splashy parameter values are not case sensitive.
+
 When `release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
