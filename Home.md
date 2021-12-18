@@ -23,7 +23,7 @@ _**The best way to see how Splashy works is to run the [SplashyTest](Splashy/wik
 * Optional Font name, size, weight, and quality.
 * Optional standard font effects: quality, italic, strike, and Underline.
 * Optional embedded png type images.
-* An additional interface, [SplashyTest](Splashy/wiki#SplashyTest) for testing and sandboxing.
+* An additional interface, [SplashyTest](Splashy/wiki#SplashyTest), for testing and sandboxing.
 
 ## [Usage](#Usage):
 Place the class in the script and make the function reference like:
@@ -85,8 +85,8 @@ The parameters are listed below with brief descriptions:
 * vMovable: Splashy can be moved with mouse.
 * vBorder: No border if empty or zero, else use either a **string ""** containing [extended](https://docs.microsoft.com/en-us/windows/win32/winmsg/extended-window-styles) or [standard](https://www.autohotkey.com/docs/misc/Styles.htm#Common) borders. Extended are any combination of **W** (`WS_EX_WINDOWEDGE`), **S** (`WS_EX_STATICEDGE`), **C** (`WS_EX_CLIENTEDGE`), and **D** (`WS_EX_DLGMODALFRAME`). Standard borders as per GUI docs: **B** for thin border, any other value (other than **WSCD**) is `WS_DLGFRAME`. Lower case **wscd** or **b** also accepted. (Also see [Notes](#Notes)).
 * vImgTxtSize: Size Splashy image width to match the width of longest text in controls, and of multiline portions.
-* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. A (quoted) **c** (or **C**) applied to any of `vPosX` or `vPosY` will centre Splashy on the appropriate axes.
-* vMgnX, vMgnY: Horizontal and vertical margins. "d" (or "D") for defaults (`SM_CXEDGE`, `SM_CYEDGE`).
+* vPosX, vPosY: Left, top, screen co-ordinates for Splashy. A (quoted) **C** (or **c**) applied to any of `vPosX` or `vPosY` will centre Splashy on the appropriate axes.
+* vMgnX, vMgnY: Horizontal and vertical margins. "D" (or "d") for the defaults (`SM_CXEDGE`, `SM_CYEDGE`).
 * vImgW, vImgH: Width and height for Splashy for any value 10 or greater. If greater than zero, proportionate of image dimensions. If a negative value ranging from -10 to 0, proportionate of screen width/height. Otherwise, for zero or other negative values, image dimensions assumed.
 
 * mainText: Text to appear above the image.
@@ -111,7 +111,7 @@ When `release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
-`initSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
+`InitSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread.
 
 `InitSplash`, `instance`, and `release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
@@ -244,7 +244,7 @@ List:
 * Introduce vImgTxtSize: size image to text
 * Removed vCentre as redundant
 * Refactor code for text controls
-
+* Refactor SplashyTest code
 
 ### AHK v2: In the pipeline.
 
