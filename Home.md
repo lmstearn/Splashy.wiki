@@ -73,7 +73,7 @@ The parameters are listed below with brief descriptions:
 
 * InitSplash: Resets all parameters stored in Splashy class to base (see [Notes](#Notes)).
 * Instance: Parameter directs changes to an existing instance of the image, or creates new instances (see [Notes](#Notes)).
-* Parent: Splashy becomes the child window of the calling AHK gui thread.
+* Parent: Splashy becomes the child window of the calling AHK gui thread (or the [Last Found](https://www.autohotkey.com/docs/misc/WinTitle.htm#LastFoundWindow) AHK gui window).
 * Release: Resets and clears Splashy, destroying all images (see [Notes](#Notes)).
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
 * imageUrl: Url path of image.
