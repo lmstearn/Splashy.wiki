@@ -208,8 +208,9 @@ The way the gui works is:
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
-* With the movable option on, moving the form either across the edge of the parent form or screen can cause Splashy/AHK to deadlock. Investigating: a suspect is Windows internal handling of negative co-ordinates in certain multi-monitor setups.
+* With the movable option on, moving the form either across the edge of the parent form or screen can cause Splashy/AHK to deadlock in vary rare cases.
 * No sizing borders intended for implementation in Splashy.
+* Specifiying **c** for `vPosX` or `vPosY` in the _first_ call centres Splashy as expected, but the default co-ordinates for subsequent calls become last position for subsequent calls. This is "by design" (for testing), and not applicable if **c** is first set in later calls of Splashy.
 * Certain commented sections of code are retained for the possible implementation of Marquee. They can be removed as per feedback.
 
 ## [WishList](#WishList):
