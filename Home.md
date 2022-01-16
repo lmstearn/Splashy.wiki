@@ -214,6 +214,7 @@ The way the gui works is:
 * With the movable option on, moving the form either across the edge of the parent form or screen can cause Splashy/AHK to deadlock in very rare cases.
 * No sizing borders intended for implementation in Splashy.
 * Specifying **c** for `vPosX` or `vPosY` in the _first_ call centres Splashy as expected, but the co-ordinate values then default to _last position_ in subsequent Splashy calls This is "by design" (for testing), and not applicable when **c** is first set in later calls of Splashy.
+* Depending on CPU Hz, larger images might offer slower load times along with jerky script response. Images less then a megabyte in size should not be deterrent to Splashy's performance, however.
 * Certain commented sections of code are retained for the possible implementation of Marquee. They can be removed as per feedback.
 
 ## [WishList](#WishList):
