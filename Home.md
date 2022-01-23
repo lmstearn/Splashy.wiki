@@ -77,7 +77,7 @@ The parameters are listed below with brief descriptions:
 * Release: Resets and clears Splashy, destroying all images (see [Notes](#Notes)).
 * imagePath: Pathname of image, or an asterisk **"*"** for the embedded image.
 * imageUrl: Url path of image.
-* bkgdColour: Background colour.
+* bkgdColour: Background colour, a quoted null gets the system default.
 * transcol: A toggle. Uses [Winset](https://www.autohotkey.com/docs/commands/WinSet.htm#TransColor) to make all background colours set in Splashy to transparent.
 * vHide: Hides Splashy.
 * noHWndActivate: Does not activate Splashy.
@@ -90,7 +90,7 @@ The parameters are listed below with brief descriptions:
 * vImgW, vImgH: Width and height for Splashy for any value 10 or greater. If greater than zero, proportionate of image dimensions. If a negative value ranging from -10 to 0, proportionate of screen width/height. Otherwise, for zero or other negative values, image dimensions assumed.
 
 * mainText: Text to appear above the image.
-* mainBkgdColour: Background colour.
+* mainBkgdColour: Background colour, a quoted null gets the system default.
 * mainFontName: Name of an installed font, else defaults to "Verdana".
 * mainFontSize: Font size: pos. integer usually under ~200.
 * mainFontWeight: Font weight (docs: 1 => 1000 (400 is normal and 700 is bold))
@@ -198,7 +198,7 @@ When `transCol` is used, margins are automatically set to 0, and text background
 
 This utility demonstrates the capabilities of Splashy. The items in the GUI of SplashyTest (based on Speedmaster's [playlist](https://www.autohotkey.com/boards/viewtopic.php?f=6&t=3851&p=339441&#p339441) are arranged as per the Splashy function as described above. It features:
 * A basic Font dialog for testing. The main limitations are that the font _sizes_ in the up/down control are not saved to the Splashy gui, and the font names are retrieved from the script only, not system enumerated or checked.
-* A standard colour selection dialog for the colours in Splashy.
+* A standard colour selection dialog for the colours in Splashy, the null value is not available.
 * A dialog for input of either a `FileSelect` for the `ImagePath` or an asterisk **"*"** for the embedded image.
 * Other values and strings use input boxes which do not support multiline.
 * Parameters like `vBorder` which can accept an empty value in the class when intended for removal, will (instead of the null value), either accept 0 in the SplashyTest dialog or be switched off there for the same effect.
