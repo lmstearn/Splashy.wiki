@@ -211,7 +211,8 @@ The way the gui works is:
 ## [Issues](#Issues):
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
-* With the movable option on, moving the form either across the edge of the parent form or screen can cause Splashy/AHK to deadlock in very rare cases.
+* With the movable option on, moving the form with text either across the edge of the parent form or screen rapidly, may cause a function like SelectObject to fail, or even Splashy/AHK to deadlock in very rare cases.
+* Text may not be visible while moving Splashy in a parent.
 * No sizing borders intended for implementation in Splashy.
 * Specifying **c** for `vPosX` or `vPosY` in the _first_ call centres Splashy as expected, but the co-ordinate values then default to _last position_ in subsequent Splashy calls This is "by design" (for testing), and not applicable when **c** is first set in later calls of Splashy.
 * Depending on CPU Hz, larger images might offer slower load times along with jerky script response. Images less then a megabyte in size should not be deterrent to Splashy's performance, however.
