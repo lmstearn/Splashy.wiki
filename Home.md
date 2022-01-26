@@ -92,10 +92,10 @@ The parameters are listed below with brief descriptions:
 * mainText: Text to appear above the image.
 * mainBkgdColour: Background colour, a quoted null gets the system default.
 * mainFontName: Name of an installed font, all else including a quoted null defaults to "Verdana".
-* mainFontSize: Font size: pos. integer usually under ~200.
-* mainFontWeight: Font weight (docs: 1 => 1000 (400 is normal and 700 is bold))
+* mainFontSize: Font size: integer between 1 and 200, else defaults to 12 (subtext is 10).
+* mainFontWeight: Font weight (docs: 1 => 1000: 400 is normal, 700 is bold), other input values assigned 600 (subtext is 400), the default.
 * mainFontColour: Font colour.
-* mainFontQuality: Either 0, 1, 2, 3, 4, 5. Refer docs for details
+* mainFontQuality: Either 0, 1, 2, 3, 4, 5, else defaults to 1. Refer docs for details
 * mainFontItalic: _Text in italics_.
 * mainFontStrike: ~~Strike-through text~~.
 * mainFontUnderline: <ins>Underlined text</ins>.
