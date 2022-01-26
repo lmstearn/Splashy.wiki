@@ -91,7 +91,7 @@ The parameters are listed below with brief descriptions:
 
 * mainText: Text to appear above the image.
 * mainBkgdColour: Background colour, a quoted null gets the system default.
-* mainFontName: Name of an installed font, else defaults to "Verdana".
+* mainFontName: Name of an installed font, all else including a quoted null defaults to "Verdana".
 * mainFontSize: Font size: pos. integer usually under ~200.
 * mainFontWeight: Font weight (docs: 1 => 1000 (400 is normal and 700 is bold))
 * mainFontColour: Font colour.
