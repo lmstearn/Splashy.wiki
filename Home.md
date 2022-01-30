@@ -132,7 +132,7 @@ The file handling of the image is always performed in the directory where the Sp
 The short:
 `ImagePath` overrides the `imageUrl` field.
 ### The long:
-If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` is invalid, the `imageUrl` is used, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
+If the `imagePath` is valid, the `imageUrl` is ignored. To use `imageUrl`, specify the `imagePath` as empty (or invalid) if it has already been set and valid. Thus, if the `imagePath` currently in use is either `A_AhkPath` or an invalid filename, the `imageUrl` field will be the new image source, and the saved `imageUrl` file will assume the name constituent in the non-empty `imagePath` field, else it uses its own. In this way, the `imagePath` field can be used by the caller to track multiple url downloads. <br> If both the `imagePath` and `imageUrl` fields are invalid, the default AHK wallpaper is downloaded and used for the image.
 
 …
 
