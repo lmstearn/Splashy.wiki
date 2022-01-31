@@ -119,7 +119,7 @@ A new "`instance`" of the Splashy image is created when specifying some index ot
 
 A limitation of Splashy is borders cannot be used for sizing images. _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
-Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin). 
+Splashy sets margins by positioning the controls rather than call [Gui, Margin](https://www.autohotkey.com/docs/commands/Gui.htm#Margin), however there is no top margin, due to programmatical issues relocating the image in the DC.
 
 If a **key**: **value** pair combination is omitted, or a value is invalid for the key, the previous non empty _value_ for the key is used, else the key assumes (base) default values. Font strings are handled as with the AHK [GUI](https://www.autohotkey.com/docs/commands/Gui.htm#Margin) command, other values undergo usual validation schema.
 
@@ -212,7 +212,7 @@ The way the gui works is:
 * If the calling script has `GdiplusStartup` already active, then comment out the lines containing that along with `GdiplusShutdown` and hGDIPLUS.
 * If a portion of the form is positioned or moved off the current monitor, then back on the current monitor, the portion of corresponding text may not repaint, even after a call of PaintDC. Possibly repairable.
 * With the movable option on, moving the form with text either across the edge of the parent form or screen rapidly, may cause a function like SelectObject to fail, or even Splashy/AHK to deadlock in very rare cases.
-* Text may not be visible while moving Splashy in a parent, especially when moved outside the parent window borders.
+* Text and margins may not be visible while moving Splashy in a newly set parent form, especially when moved outside the parent window borders, due to internal windows modal loops. Text is generally visible in the parent in later calls of Splashy.
 * No sizing borders intended for implementation in Splashy.
 * Specifying **c** for `vPosX` or `vPosY` in the _first_ call centres Splashy as expected, but the co-ordinate values then default to _last position_ in subsequent Splashy calls This is "by design" (for testing), and not applicable when **c** is first set in later calls of Splashy.
 * Depending on CPU Hz, larger images might offer slower load times along with jerky script response. Images less then a megabyte in size should not be deterrent to Splashy's performance, however.
