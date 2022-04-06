@@ -252,6 +252,10 @@ List:
 * Refactor code for text controls
 * Refactor SplashyTest code
 
+### 1.4 Beta Update:
+* Fixed Instance defaults
+* Fixed parentIn
+
 ### AHK v2: In the pipeline.
 
 ## Credits:
