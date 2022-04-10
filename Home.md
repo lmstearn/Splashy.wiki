@@ -256,6 +256,10 @@ List:
 * Fixed Instance defaults
 * Fixed parentIn
 
+### 1.5 Beta Update:
+* Fixed initializations
+
+
 ### AHK v2: In the pipeline.
 
 ## Credits:
