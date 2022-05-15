@@ -259,6 +259,8 @@ List:
 ### 1.5 Beta Update:
 * Fixed initializations
 
+### 1.6 Beta Update:
+* Better GDI error handling
 
 ### AHK v2: In the pipeline.
 
