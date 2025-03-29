@@ -105,19 +105,19 @@ A similar list of values exists for the (sub) text located below the Splashy ima
 
 ## [Notes](#Notes):
 
-All Splashy parameter values are saved between calls unless `release` or `InitSplash` is set, 
+All Splashy parameter values are saved between calls unless `Release` or `InitSplash` is set, 
 
 Splashy parameter values are not case sensitive.
 
-When `release` is set in the call, all other parameters in the list are ignored.
+When `Release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
 `InitSplash` is used to reset all the **key**: **value** combinations _not_ included in the current (or active) `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread. Existing windows are not destroyed.
 
-`InitSplash`, `instance`, and `release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
+`InitSplash`, `Instance`, and `Release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
-A new "`instance`" of the Splashy image is created when specifying some index other than what is contained in the set of existing instances {1, 2, ..., MaxGuis := 1000}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A non-numeric or zero value defaults to 1, and larger negative values are ignored.
+A new "`Instance`" of the Splashy image is created when specifying some index other than what is contained in the set of existing instances {1, 2, ..., MaxGuis := 1000}. Only one new image instance can be created with each call of Splashy, it will inherit the attributes of the last instance, along with any other updated attributes in the current Splashy parameter list. Alternatively, if a number _in_ the preceding set {1, 2, ...} is entered, updates will be made to the corresponding numbered instance of Splashy image. If the number in the preceding set is prefixed with a minus sign, the corresponding Splashy image instance will be removed. A non-numeric or zero value defaults to 1, and larger negative values are ignored.
 
 A limitation of Splashy is borders cannot be used for sizing images. _All_ existing borders are reset and replaced with those specified in the most recent pass of `vBorder`.
 
