@@ -264,6 +264,12 @@ List:
 ### 1.6 Beta Update:
 * Better GDI error handling
 
+### 1.7 Beta Update:
+Fixed paint issues in 1.6 update
+
+### 1.8 Beta Update:
+Correct wrong button ref. in SplashyTest
+
 ### AHK v2: In the pipeline.
 
 ## Credits:
