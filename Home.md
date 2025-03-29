@@ -105,7 +105,7 @@ A similar list of values exists for the (sub) text located below the Splashy ima
 
 ## [Notes](#Notes):
 
-All Splashy parameter values are saved between calls unless `Release`, a new `Instance` value, or `InitSplash` is set, 
+All Splashy parameter values are saved between calls unless `Release` or `InitSplash` is set, 
 
 Splashy parameter values are not case sensitive.
 
