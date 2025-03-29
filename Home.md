@@ -105,13 +105,15 @@ A similar list of values exists for the (sub) text located below the Splashy ima
 
 ## [Notes](#Notes):
 
+All Splashy parameter values are saved between calls unless `release` or `InitSplash` is set, 
+
 Splashy parameter values are not case sensitive.
 
 When `release` is set in the call, all other parameters in the list are ignored.
 
 If a parameter is not expressed in **key**: **value** form, the script will terminate. Keys not in the above list are ignored, and values are limited to either a numerical quantity or a literal (quoted) string.
 
-`InitSplash` is used to reset all the **key**: **value** combinations _not_ included in the current `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread. Existing windows are not destroyed.
+`InitSplash` is used to reset all the **key**: **value** combinations _not_ included in the current (or active) `Splashy` parameter list to their (base) defaults, consequently `initSplash` has no effect in the _first_ call from the originating thread. Existing windows are not destroyed.
 
 `InitSplash`, `instance`, and `release` are the only parameters which are not saved between calls of Splashy, thus automatically reverting to default values if not set again in a following call.
 
