@@ -9,7 +9,7 @@ A while back, one of our erstwhile AHK frequent posters had the idea of providin
 ## Why?
 Recommended for use in a script by greeting, transition, or any other purpose to illustrate or highlight some feature or subject of topical interest.
 
-_**The best way to see how Splashy works is to run the [SplashyTest](Splashy/wiki#SplashyTest) script.**_
+_**The best way to see how Splashy works is to run the [SplashyTest](#SplashyTest) script.**_
 
 ## [Features](#Features):
 * Handles multiple images.
